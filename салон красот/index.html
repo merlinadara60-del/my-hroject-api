@@ -1,0 +1,1872 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arte Beauty — салон красоты в Казани | Брови, ресницы, маникюр, педикюр</title>
+    <meta name="description" content="Салон красоты Arte Beauty. 4 мастера с опытом от 4 лет. Ламинирование бровей и ресниц, наращивание, маникюр, педикюр. Скидка 10% на первый визит." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Serif+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FEF5E6;
+            color: #000000;
+            line-height: 1.6;
+            font-weight: 400;
+            letter-spacing: 0.3px;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: #000000;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 36px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 18px;
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            text-align: center;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: #000000;
+            color: #FEF5E6;
+            animation: pulse 2s infinite;
+        }
+
+        .btn-primary:hover {
+            background: #333333;
+            transform: scale(1.02);
+            animation: none;
+        }
+
+        @keyframes pulse {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.04);
+            }
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #000000;
+            border: 2px solid #000000;
+        }
+
+        .btn-outline:hover {
+            background: #000000;
+            color: #FEF5E6;
+        }
+
+        /* Иконки в строке */
+        .icon-inline {
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 4px;
+            flex-shrink: 0;
+        }
+
+        /* ===== НАВИГАЦИЯ ===== */
+        .header-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: transparent;
+            box-shadow: none;
+            z-index: 1000;
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .header-nav.scrolled {
+            background: rgba(254, 245, 230, 0.97);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            padding: 10px 0;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-family: 'Noto Serif Display', serif;
+            font-weight: 700;
+            font-size: 24px;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .logo span {
+            color: #FFFFFF;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .header-nav.scrolled .logo,
+        .header-nav.scrolled .logo span {
+            color: #000000;
+            text-shadow: none;
+        }
+
+        .burger {
+            display: none;
+            font-size: 30px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: #FFFFFF;
+            padding: 5px;
+            line-height: 1;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1001;
+        }
+
+        .header-nav.scrolled .burger {
+            color: #000000;
+            text-shadow: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            list-style: none;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .nav-links a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #FFFFFF;
+            padding: 8px 16px;
+            border-radius: 30px;
+            transition: 0.3s;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-links a:hover {
+            background: rgba(238, 219, 204, 0.4);
+        }
+
+        .header-nav.scrolled .nav-links a {
+            color: #000000;
+            text-shadow: none;
+        }
+
+        .header-nav.scrolled .nav-links a:hover {
+            background: #EEDBCC;
+        }
+
+        /* Адаптив навигации */
+        @media (max-width: 992px) {
+            .nav-links a {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .burger {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(254, 245, 230, 0.98);
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+                padding: 20px;
+                gap: 4px;
+                z-index: 999;
+                border-radius: 0 0 16px 16px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                display: block;
+                text-align: center;
+                padding: 14px 20px;
+                font-size: 17px;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+                border-radius: 12px;
+                color: #000000;
+                text-shadow: none;
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 20px;
+            }
+            .burger {
+                font-size: 26px;
+            }
+            .nav-links a {
+                font-size: 16px;
+                padding: 12px 16px;
+            }
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 0 60px;
+            background: #FEF5E6;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            padding: 40px 30px;
+            margin: 0 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(28px, 5vw, 48px);
+            color: #FFFFFF;
+            margin-bottom: 10px;
+            line-height: 1.2;
+            font-weight: 800;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero h1 span {
+            color: #FFFFFF;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(16px, 2.5vw, 20px);
+            color: #FFFFFF;
+            margin-bottom: 30px;
+            font-weight: 500;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+
+        .hero-address {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+            font-weight: 400;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-perks {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: #FFFFFF;
+            font-weight: 500;
+            font-family: 'Montserrat', sans-serif;
+            justify-content: center;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-perks span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Адаптив Hero */
+        @media (max-width: 768px) {
+            .hero {
+                min-height: auto;
+                padding: 120px 0 50px;
+            }
+            .hero-content {
+                padding: 30px 15px;
+            }
+            .hero-btns {
+                gap: 10px;
+            }
+            .hero-btns .btn {
+                width: 100%;
+                max-width: 300px;
+                font-size: 16px;
+                padding: 12px 24px;
+            }
+            .hero-perks {
+                gap: 12px;
+                font-size: 13px;
+            }
+            .hero-address {
+                font-size: 13px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 100px 0 40px;
+            }
+            .hero-content {
+                padding: 20px 10px;
+            }
+            .hero h1 {
+                font-size: 26px;
+            }
+            .hero-sub {
+                font-size: 15px;
+            }
+            .hero-btns .btn {
+                font-size: 15px;
+                padding: 10px 20px;
+            }
+            .hero-perks {
+                flex-direction: column;
+                align-items: center;
+                gap: 8px;
+                font-size: 12px;
+            }
+            .hero-perks span svg {
+                width: 18px;
+                height: 18px;
+            }
+        }
+
+        /* ===== ПОЧЕМУ ВЫБИРАЮТ НАС ===== */
+        .why-us-section {
+            min-height: 100vh;
+            background-image: url('фото салона красоты .jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .why-us-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.15);
+            z-index: 1;
+        }
+
+        .why-us-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .why-us-title {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(24px, 4vw, 32px);
+            font-weight: 800;
+            color: #FFFFFF;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .why-us-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .why-us-card {
+            flex: 1 1 200px;
+            max-width: 250px;
+            background: rgba(254, 245, 230, 0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 32px 20px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .why-us-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+            background: rgba(254, 245, 230, 0.65);
+        }
+
+        .why-us-card .number {
+            font-size: clamp(28px, 4vw, 38px);
+            font-weight: 800;
+            color: #000;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            font-family: 'Noto Serif Display', serif;
+        }
+
+        .why-us-card .label {
+            font-size: clamp(12px, 1.5vw, 14px);
+            font-weight: 600;
+            color: #000;
+            line-height: 1.4;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Адаптив Why Us */
+        @media (max-width: 992px) {
+            .why-us-section {
+                background-attachment: scroll;
+            }
+            .why-us-cards {
+                gap: 16px;
+            }
+            .why-us-card {
+                flex: 1 1 calc(50% - 16px);
+                max-width: calc(50% - 16px);
+                padding: 24px 16px;
+                background: rgba(254, 245, 230, 0.45);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .why-us-section {
+                min-height: auto;
+                padding: 60px 0;
+                align-items: flex-start;
+            }
+            .why-us-container {
+                padding: 40px 16px;
+            }
+            .why-us-title {
+                margin-bottom: 30px;
+                text-align: center;
+                font-size: 22px;
+            }
+            .why-us-cards {
+                gap: 16px;
+            }
+
+            .why-us-card {
+                flex: 1 1 calc(50% - 16px);
+                max-width: calc(50% - 16px);
+                padding: 12px 8px;
+                border-radius: 0;
+                background: transparent;
+                backdrop-filter: none;
+                -webkit-backdrop-filter: none;
+                border: none;
+                box-shadow: none;
+            }
+
+            .why-us-card:hover {
+                background: transparent;
+                transform: none;
+                box-shadow: none;
+            }
+
+            .why-us-card .number {
+                font-size: 28px;
+                color: #FFFFFF;
+                text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+            }
+
+            .why-us-card .label {
+                font-size: 11px;
+                color: #FFFFFF;
+                text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+                text-transform: none;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .why-us-card {
+                flex: 1 1 100%;
+                max-width: 100%;
+                padding: 10px 6px;
+            }
+            .why-us-card .number {
+                font-size: 32px;
+            }
+            .why-us-card .label {
+                font-size: 13px;
+            }
+        }
+
+        /* ===== СЕКЦИИ ===== */
+        .section {
+            padding: 80px 0;
+        }
+
+        .services-section,
+        .portfolio-section,
+        .masters-section,
+        .reviews-section,
+        .map-section,
+        .booking-section {
+            padding-top: 40px;
+            padding-bottom: 80px;
+        }
+
+        .section-title {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(26px, 4vw, 36px);
+            color: #000000;
+            text-align: center;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .section-sub {
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            color: #000000;
+            margin-bottom: 40px;
+            font-weight: 500;
+            font-size: clamp(14px, 2vw, 16px);
+        }
+
+        /* ===== УСЛУГИ ===== */
+        .services-wrapper {
+            position: relative;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        .service-block {
+            background: #EEDBCC;
+            padding: 28px 22px;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .service-block:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-block h3 {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(18px, 2vw, 22px);
+            color: #000000;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .service-list {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+            font-size: 14px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            gap: 8px;
+        }
+
+        .service-item:last-child {
+            border-bottom: none;
+        }
+
+        .service-item .name {
+            flex: 2;
+        }
+
+        .service-item .price {
+            flex: 1;
+            text-align: right;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .carousel-btn {
+            display: none;
+        }
+
+        /* Адаптив услуг */
+        @media (max-width: 1100px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .services-grid {
+                display: flex;
+                gap: 0;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }
+            .services-grid::-webkit-scrollbar {
+                display: none;
+            }
+            .service-block {
+                flex: 0 0 85%;
+                scroll-snap-align: start;
+                border-radius: 20px;
+                padding: 24px 18px;
+            }
+            .carousel-btn {
+                display: flex;
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 36px;
+                height: 36px;
+                border-radius: 50%;
+                background: #000000;
+                color: #FEF5E6;
+                border: none;
+                cursor: pointer;
+                font-size: 18px;
+                z-index: 10;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            }
+            .carousel-btn.prev {
+                left: 2px;
+            }
+            .carousel-btn.next {
+                right: 2px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .service-block {
+                flex: 0 0 92%;
+                padding: 20px 14px;
+            }
+            .service-item {
+                font-size: 13px;
+            }
+        }
+
+        /* ===== ПОРТФОЛИО ===== */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: 2px solid #EEDBCC;
+            padding: 10px 22px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 15px;
+            color: #000000;
+            white-space: nowrap;
+        }
+
+        .tab-btn.active {
+            border-color: #000000;
+            background: #000000;
+            color: #FEF5E6;
+        }
+
+        .tab-btn:hover {
+            border-color: #000000;
+        }
+
+        .tab-content {
+            display: none;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .tab-content.active {
+            display: grid;
+        }
+
+        .portfolio-item {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #FEF5E6;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .portfolio-item .caption {
+            padding: 12px 16px;
+            font-size: 14px;
+            color: #000000;
+            font-weight: 500;
+        }
+
+        /* Адаптив портфолио */
+        @media (max-width: 768px) {
+            .tabs {
+                gap: 6px;
+            }
+            .tab-btn {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+            .tab-content {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                gap: 12px;
+            }
+            .portfolio-item img {
+                height: 160px;
+            }
+            .portfolio-item .caption {
+                font-size: 12px;
+                padding: 8px 10px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .tab-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+            .tab-content {
+                grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+                gap: 8px;
+            }
+            .portfolio-item img {
+                height: 140px;
+            }
+        }
+
+        /* ===== МАСТЕРА ===== */
+        .masters-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .master-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 24px;
+            padding: 24px 16px;
+            text-align: center;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .master-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .master-card .photo {
+            width: 100%;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background: #EEDBCC;
+            margin: 0 auto 16px;
+            overflow: hidden;
+            max-width: 200px;
+        }
+
+        .master-card .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .master-card .name {
+            font-family: 'Noto Serif Display', serif;
+            font-weight: 700;
+            font-size: clamp(16px, 2vw, 20px);
+            color: #000000;
+        }
+
+        .master-card .spec {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            margin: 4px 0;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .master-card .exp {
+            font-weight: 600;
+            font-size: 13px;
+            margin-bottom: 16px;
+            color: #666;
+        }
+
+        .master-card .btn {
+            padding: 10px 16px;
+            font-size: 13px;
+            margin-top: auto;
+            width: 100%;
+            max-width: 200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .masters-note {
+            text-align: center;
+            margin-bottom: 40px;
+            background: transparent;
+            padding: 0;
+            font-weight: 600;
+            color: #000000;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* Адаптив мастеров */
+        @media (max-width: 992px) {
+            .masters-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            .master-card .photo {
+                max-width: 160px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .masters-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+                max-width: 320px;
+                margin: 0 auto;
+            }
+            .master-card {
+                padding: 20px 16px;
+            }
+            .master-card .photo {
+                max-width: 150px;
+            }
+            .masters-note {
+                font-size: 13px;
+                margin-bottom: 24px;
+            }
+        }
+
+        /* ===== ОТЗЫВЫ ===== */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .review-card {
+            background: #FEF5E6;
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .review-card .author {
+            font-weight: 700;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .review-card .text {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .review-card .date {
+            font-size: 12px;
+            margin-top: 10px;
+            color: #888;
+        }
+
+        .rating-block {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .rating-block .big {
+            font-size: clamp(36px, 5vw, 48px);
+            font-weight: 700;
+            font-family: 'Noto Serif Display', serif;
+        }
+
+        /* Адаптив отзывов */
+        @media (max-width: 700px) {
+            .reviews-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+                max-width: 450px;
+                margin: 0 auto 30px;
+            }
+            .review-card {
+                padding: 18px;
+            }
+            .review-card .text {
+                font-size: 13px;
+            }
+        }
+
+        /* ===== КАРТА ===== */
+        .map-block {
+            background: #FEF5E6;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+
+        .map-block .map-address {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .map-block .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .map-block .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .map-block .map-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .map-block .map-link a {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            background: #000000;
+            color: #FEF5E6;
+            font-weight: 600;
+            transition: 0.2s;
+            font-size: 15px;
+        }
+
+        .map-block .map-link a:hover {
+            background: #333333;
+        }
+
+        /* Адаптив карты */
+        @media (max-width: 600px) {
+            .map-block {
+                padding: 16px;
+                border-radius: 16px;
+            }
+            .map-block .map-container {
+                height: 300px;
+            }
+            .map-block .map-address {
+                font-size: 13px;
+            }
+            .map-block .map-link a {
+                padding: 10px 20px;
+                font-size: 14px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        /* ===== ЗАПИСЬ ===== */
+        .booking-section-inner {
+            padding: 40px 0 60px 0;
+        }
+
+        .booking-title {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(26px, 4vw, 36px);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .booking-subtitle {
+            text-align: center;
+            font-size: clamp(15px, 2vw, 18px);
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .booking-intro {
+            text-align: center;
+            font-size: 15px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .info-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .info-card {
+            background: #EEDBCC;
+            border-radius: 16px;
+            padding: 20px 24px;
+            flex: 1 1 200px;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .info-card .icon svg {
+            width: 32px;
+            height: 32px;
+            stroke: #000000;
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .info-card .label {
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .info-card .value {
+            font-size: 13px;
+            margin-top: 4px;
+            color: #333;
+        }
+
+        .form-section {
+            background: #EEDBCC;
+            border-radius: 24px;
+            padding: 30px;
+            margin-top: 20px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .form-section .or-text {
+            text-align: center;
+            font-weight: 500;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            font-size: 15px;
+            background: #FEF5E6;
+            font-family: 'Montserrat', sans-serif;
+            transition: border 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #000000;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            border-radius: 50px;
+            background: #000000;
+            color: #FEF5E6;
+            font-weight: 700;
+            font-size: 17px;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .btn-submit:hover {
+            background: #333333;
+        }
+
+        /* Адаптив записи */
+        @media (max-width: 600px) {
+            .form-section {
+                padding: 20px 16px;
+                border-radius: 16px;
+            }
+            .info-cards {
+                gap: 12px;
+            }
+            .info-card {
+                flex: 1 1 100%;
+                max-width: 100%;
+                padding: 16px;
+            }
+            .btn-submit {
+                font-size: 16px;
+                padding: 12px;
+            }
+            .form-group input,
+            .form-group select {
+                font-size: 14px;
+                padding: 10px 14px;
+            }
+        }
+
+        /* ===== КОНТАКТЫ ===== */
+        .contacts-section {
+            padding: 40px 0 60px 0;
+            background: #EEDBCC;
+        }
+
+        .contacts-section .container {
+            max-width: 700px;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .contacts-title {
+            font-family: 'Noto Serif Display', serif;
+            font-size: clamp(26px, 4vw, 36px);
+            font-weight: 800;
+            margin-bottom: 24px;
+            color: #000000;
+        }
+
+        .contacts-items {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .contacts-items a {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+            color: #000000;
+            padding: 14px 28px;
+            background: #FEF5E6;
+            border-radius: 50px;
+            transition: 0.3s;
+            width: 100%;
+            max-width: 400px;
+            justify-content: center;
+            font-weight: 500;
+        }
+
+        .contacts-items a:hover {
+            background: #000000;
+            color: #FEF5E6;
+        }
+
+        .contacts-items a svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.5;
+            flex-shrink: 0;
+        }
+
+        /* Адаптив контактов */
+        @media (max-width: 500px) {
+            .contacts-items a {
+                font-size: 16px;
+                padding: 12px 20px;
+                gap: 8px;
+            }
+            .contacts-items a svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        /* ===== ФУТЕР ===== */
+        .footer {
+            background: #000000;
+            color: #FEF5E6;
+            padding: 50px 0 30px;
+            text-align: left;
+        }
+
+        .footer .container {
+            max-width: 800px;
+        }
+
+        .footer .logo {
+            font-family: 'Noto Serif Display', serif;
+            font-size: 28px;
+            color: #FEF5E6;
+            margin-bottom: 8px;
+            text-shadow: none;
+        }
+
+        .footer .logo span {
+            color: #EEDBCC;
+            text-shadow: none;
+        }
+
+        .footer .tagline {
+            font-size: 15px;
+            color: #EEDBCC;
+            margin-bottom: 20px;
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 20px;
+            margin-bottom: 20px;
+        }
+
+        .footer-nav a {
+            color: #EEDBCC;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .footer-nav a:hover {
+            color: #ffffff;
+        }
+
+        .footer-address {
+            font-size: 14px;
+            color: #EEDBCC;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer .privacy-text {
+            font-size: 12px;
+            color: #888;
+            margin: 10px 0 5px;
+        }
+
+        .footer .privacy-text a {
+            color: #EEDBCC;
+            text-decoration: underline;
+        }
+
+        .footer .small {
+            font-size: 12px;
+            color: #888;
+            margin-top: 15px;
+        }
+
+        /* Адаптив футера */
+        @media (max-width: 500px) {
+            .footer {
+                padding: 40px 0 24px;
+                text-align: center;
+            }
+            .footer .logo {
+                font-size: 24px;
+            }
+            .footer-nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 4px;
+            }
+            .footer-nav a {
+                font-size: 15px;
+                padding: 6px 0;
+            }
+            .footer-address {
+                justify-content: center;
+            }
+        }
+
+        /* ===== SCROLL REVEAL ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== ОБЩИЕ АДАПТИВНЫЕ ДОПОЛНЕНИЯ ===== */
+        @media (max-width: 480px) {
+            .section {
+                padding: 50px 0;
+            }
+            .services-section,
+            .portfolio-section,
+            .masters-section,
+            .reviews-section,
+            .map-section,
+            .booking-section {
+                padding-top: 30px;
+                padding-bottom: 50px;
+            }
+            .container {
+                padding: 0 14px;
+            }
+            .btn {
+                font-size: 15px;
+                padding: 12px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== НАВИГАЦИЯ (5 пунктов) ===== -->
+    <header class="header-nav" id="top">
+        <div class="nav-inner">
+            <div class="logo">Arte <span>Beauty</span></div>
+            <button class="burger" id="burgerBtn" aria-label="Меню">≡</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#uslugi">Цены и услуги</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#map">Карта</a></li>
+                <li><a href="#zapis">Записаться</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+        <img class="hero-bg" src="фото на главное/1 экран.jpg" alt="Главный экран салона красоты" />
+        <div class="hero-content">
+            <h1>Arte Beauty — салон красоты <span>Брови. Ресницы. Маникюр. Педикюр.</span></h1>
+            <p class="hero-sub">Наша команда: четыре мастера с опытом 4+ года</p>
+            <div class="hero-btns">
+                <a href="#zapis" class="btn btn-primary">Записаться онлайн →</a>
+                <a href="#portfolio" class="btn btn-outline">Смотреть портфолио</a>
+            </div>
+            <div class="hero-address">Казань, ул. Чистопольская, 21, 2-й этаж, павильон 205</div>
+            <div class="hero-perks">
+                <span><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><text x="12" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF" stroke="none">%</text></svg> Первый визит — скидка 10%</span>
+                <span><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><circle cx="16" cy="8" r="4" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><path d="M3 20 Q5 14 8 14 Q11 14 13 20" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><path d="M11 20 Q13 14 16 14 Q19 14 21 20" stroke="#FFFFFF" stroke-width="1.5" fill="none"/></svg> Приведи друга, получи сертификат 500₽</span>
+                <span><svg width="24" height="24" viewBox="0 0 24 24"><rect x="4" y="12" width="16" height="10" rx="2" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><path d="M8 12 L8 8 Q12 4 16 8 L16 12" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><line x1="8" y1="8" x2="8" y2="4" stroke="#FFFFFF" stroke-width="1.5"/><line x1="12" y1="8" x2="12" y2="3" stroke="#FFFFFF" stroke-width="1.5"/><line x1="16" y1="8" x2="16" y2="4" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="8" cy="3" r="1.5" fill="#FFFFFF" stroke="none"/><circle cx="12" cy="2" r="1.5" fill="#FFFFFF" stroke="none"/><circle cx="16" cy="3" r="1.5" fill="#FFFFFF" stroke="none"/></svg> Скидка на день рождения — 15%</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОЧЕМУ ВЫБИРАЮТ НАС ===== -->
+    <section class="why-us-section reveal">
+        <div class="why-us-overlay"></div>
+        <div class="container why-us-container">
+            <h2 class="why-us-title">Почему выбирают Arte Beauty</h2>
+            <div class="why-us-cards">
+                <div class="why-us-card"><div class="number">5+</div><div class="label">лет опыта</div></div>
+                <div class="why-us-card"><div class="number">800+</div><div class="label">довольных клиентов</div></div>
+                <div class="why-us-card"><div class="number">4</div><div class="label">профессиональных мастера</div></div>
+                <div class="why-us-card"><div class="number">99%</div><div class="label">рекомендуют нас</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ЦЕНЫ И УСЛУГИ ===== -->
+    <section class="section services-section reveal" id="uslugi">
+        <div class="container">
+            <h2 class="section-title">Цены и услуги</h2>
+            <p class="section-sub">Честные цены без скрытых платежей</p>
+            <div class="services-wrapper">
+                <button class="carousel-btn prev" id="servicesPrev">‹</button>
+                <button class="carousel-btn next" id="servicesNext">›</button>
+                <div class="services-grid" id="servicesGrid">
+                    <div class="service-block">
+                        <h3>Наращивание ресниц</h3>
+                        <div class="service-list">
+                            <div class="service-item"><span class="name">Классика</span><span class="price">1700₽</span></div>
+                            <div class="service-item"><span class="name">Объем 2D</span><span class="price">1900₽</span></div>
+                            <div class="service-item"><span class="name">Объем 3D</span><span class="price">2100₽</span></div>
+                            <div class="service-item"><span class="name">Объем 4D</span><span class="price">2300₽</span></div>
+                            <div class="service-item"><span class="name">Коррекция ресниц (до 2-х недель)</span><span class="price">1300₽</span></div>
+                            <div class="service-item"><span class="name">Мокрый эффект / стразы / лучи</span><span class="price">1000₽</span></div>
+                            <div class="service-item"><span class="name">Снятие без дальнейшего наращивания</span><span class="price">300₽</span></div>
+                            <div class="service-item"><span class="name">Снятие чужого наращивания</span><span class="price">1000₽</span></div>
+                        </div>
+                    </div>
+                    <div class="service-block">
+                        <h3>Брови</h3>
+                        <div class="service-list">
+                            <div class="service-item"><span class="name">Коррекция</span><span class="price">400₽</span></div>
+                            <div class="service-item"><span class="name">Окрашивание</span><span class="price">500₽</span></div>
+                            <div class="service-item"><span class="name">Окрашивание + коррекция</span><span class="price">800₽</span></div>
+                            <div class="service-item"><span class="name">Мужская коррекция</span><span class="price">400₽</span></div>
+                            <div class="service-item"><span class="name">Депиляция зоны лица</span><span class="price">200₽</span></div>
+                            <div class="service-item"><span class="name">Ламинирование / ботокс / коррекция / окрашивание</span><span class="price">1000₽</span></div>
+                        </div>
+                    </div>
+                    <div class="service-block">
+                        <h3>Маникюр</h3>
+                        <div class="service-list">
+                            <div class="service-item"><span class="name">Наращивание ногтей</span><span class="price">2300₽</span></div>
+                            <div class="service-item"><span class="name">Маникюр с покрытием</span><span class="price">1700₽</span></div>
+                            <div class="service-item"><span class="name">Маникюр без покрытия</span><span class="price">900₽</span></div>
+                            <div class="service-item"><span class="name">Снятие покрытия / опил формы</span><span class="price">400₽</span></div>
+                            <div class="service-item"><span class="name">Френч / градиент</span><span class="price">200₽</span></div>
+                            <div class="service-item"><span class="name">Дизайн ногтей / наклейки</span><span class="price">100₽</span></div>
+                        </div>
+                    </div>
+                    <div class="service-block">
+                        <h3>Педикюр</h3>
+                        <div class="service-list">
+                            <div class="service-item"><span class="name">Педикюр с полной обработкой стопы и покрытием</span><span class="price">1900₽</span></div>
+                            <div class="service-item"><span class="name">Педикюр с покрытием, без обработки стопы</span><span class="price">1700₽</span></div>
+                            <div class="service-item"><span class="name">Педикюр с полной обработкой стопы, без покрытия</span><span class="price">1300₽</span></div>
+                            <div class="service-item"><span class="name">Педикюр без покрытия</span><span class="price">900₽</span></div>
+                            <div class="service-item"><span class="name">Обработка стоп</span><span class="price">800₽</span></div>
+                            <div class="service-item"><span class="name">Френч</span><span class="price">300₽</span></div>
+                            <div class="service-item"><span class="name">Снятие покрытия</span><span class="price">300₽</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top: 40px; text-align: center;">
+                <a href="#zapis" class="btn btn-primary">Записаться на любую услугу</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОРТФОЛИО ===== -->
+    <section class="section portfolio-section reveal" id="portfolio" style="background:#EEDBCC;">
+        <div class="container">
+            <h2 class="section-title">Портфолио</h2>
+            <p class="section-sub">Наши работы говорят сами за себя</p>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="lashes">Наращивание ресниц</button>
+                <button class="tab-btn" data-tab="brows">Брови</button>
+                <button class="tab-btn" data-tab="manicure">Маникюр</button>
+                <button class="tab-btn" data-tab="pedicure">Педикюр</button>
+            </div>
+            <div class="tab-content active" id="tab-lashes">
+                <div class="portfolio-item"><img src="фото ресниц/класика нарощене ресниц.jpg" alt="Классика ресниц" /><div class="caption"><strong>Классика — 1700₽</strong></div></div>
+                <div class="portfolio-item"><img src="фото ресниц/2d наращивание.jpg" alt="Наращивание 2D" /><div class="caption"><strong>Объем 2D — 1900₽</strong></div></div>
+                <div class="portfolio-item"><img src="фото ресниц/3d наращивание.jpg" alt="Наращивание 3D" /><div class="caption"><strong>Объем 3D — 2100₽</strong></div></div>
+                <div class="portfolio-item"><img src="фото ресниц/4d нарашивание.jpg" alt="Наращивание 4D" /><div class="caption"><strong>Объем 4D — 2300₽</strong></div></div>
+            </div>
+            <div class="tab-content" id="tab-brows">
+                <div class="portfolio-item"><img src="брови/ккорекция бровей.jpg" alt="Коррекция бровей" /><div class="caption"><strong>Коррекция — 400₽</strong></div></div>
+                <div class="portfolio-item"><img src="брови/брови окрашивание.jpg" alt="Окрашивание бровей" /><div class="caption"><strong>Окрашивание — 500₽</strong></div></div>
+                <div class="portfolio-item"><img src="брови/ламинирование бровей.jpg" alt="Ламинирование бровей" /><div class="caption"><strong>Ламинирование — 1000₽</strong></div></div>
+            </div>
+            <div class="tab-content" id="tab-manicure">
+                <div class="portfolio-item"><img src="маникюр/нарашивание ногтей до и после.jpg" alt="Маникюр с покрытием" /><div class="caption"><strong>Маникюр с покрытием — 1700₽</strong></div></div>
+                <div class="portfolio-item"><img src="маникюр/нарощене ногти.jpg" alt="Наращивание ногтей" /><div class="caption"><strong>Наращивание ногтей — 2300₽</strong></div></div>
+                <div class="portfolio-item"><img src="маникюр/дизайн ногтей.jpg" alt="Дизайн ногтей" /><div class="caption"><strong>Дизайн — от 100₽</strong></div></div>
+            </div>
+            <div class="tab-content" id="tab-pedicure">
+                <div class="portfolio-item"><img src="педикюр/педикюр.jpg" alt="Педикюр — до/после" /><div class="caption"><strong>Педикюр — до/после</strong></div></div>
+                <div class="portfolio-item"><img src="педикюр/педикюр френч.jpg" alt="Педикюр френч" /><div class="caption"><strong>Френч — 300₽</strong></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== МАСТЕРА ===== -->
+    <section class="section masters-section reveal" id="masters">
+        <div class="container">
+            <h2 class="section-title">Наши мастера — опыт и забота</h2>
+            <div class="masters-note">
+                <svg class="icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="#EEDBCC" stroke="#000000" stroke-width="1.5">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                Все мастера прошли курс повышения квалификации
+            </div>
+            <div class="masters-grid">
+                <div class="master-card">
+                    <div class="photo"><img src="фото мастеров/специалист 1.jpg" alt="Екатерина" /></div>
+                    <div class="name">Екатерина</div>
+                    <div class="spec">Бровист, ламинирование бровей и ресниц</div>
+                    <div class="exp">Стаж 5 лет</div>
+                    <a href="#zapis" class="btn btn-primary">Записаться к Екатерине</a>
+                </div>
+                <div class="master-card">
+                    <div class="photo"><img src="фото мастеров/специалист 2.jpg" alt="Алина" /></div>
+                    <div class="name">Алина</div>
+                    <div class="spec">Наращивание ресниц (2D/3D)</div>
+                    <div class="exp">Стаж 4 года</div>
+                    <a href="#zapis" class="btn btn-primary">Записаться к Алине</a>
+                </div>
+                <div class="master-card">
+                    <div class="photo"><img src="фото мастеров/специалист 3.jpg" alt="Дарья" /></div>
+                    <div class="name">Дарья</div>
+                    <div class="spec">Маникюр, педикюр (универсал)</div>
+                    <div class="exp">Стаж 6 лет</div>
+                    <a href="#zapis" class="btn btn-primary">Записаться к Дарье</a>
+                </div>
+                <div class="master-card">
+                    <div class="photo"><img src="фото мастеров/специалист  4.jpg" alt="Марина" /></div>
+                    <div class="name">Марина</div>
+                    <div class="spec">Маникюр, педикюр</div>
+                    <div class="exp">Стаж 4 года</div>
+                    <a href="#zapis" class="btn btn-primary">Записаться к Марине</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <section class="section reviews-section reveal" id="otzyvy" style="background:#EEDBCC;">
+        <div class="container">
+            <h2 class="section-title">Что говорят наши клиенты</h2>
+            <div class="rating-block"><span class="big">4.9</span> на основе 87 отзывов</div>
+            <div class="reviews-grid">
+                <div class="review-card"><div class="author">@anna_kzn</div><div class="text">«Делала наращивание 2D у Алины — ресницы как кукольные, держатся уже 3 недели. Спасибо!»</div><div class="date">вчера</div></div>
+                <div class="review-card"><div class="author">Ольга</div><div class="text">«Очень понравился маникюр у Дарьи, стойкость 2 недели, аккуратно. И внутри ТЦ удобно — пока ходишь по магазинам, заодно записалась»</div><div class="date">3 дня назад</div></div>
+                <div class="review-card"><div class="author">@maria_s</div><div class="text">«Ламинирование бровей у Екатерины — просто бомба! Брови держат форму уже месяц, очень естественно»</div><div class="date">5 дней назад</div></div>
+                <div class="review-card"><div class="author">Александра</div><div class="text">«Педикюр с покрытием — идеально! Ногти блестят, обработка стоп на высоте. Теперь только к Марине»</div><div class="date">неделю назад</div></div>
+                <div class="review-card"><div class="author">@elenab_</div><div class="text">«Наращивание 3D у Алины — ресницы объемные, но лёгкие. Глаза не устают. Очень довольна!»</div><div class="date">2 недели назад</div></div>
+            </div>
+            <div style="margin-top: 30px; text-align: center;">
+                <a href="https://instagram.com/arte.beauty_kzn" target="_blank" class="btn btn-outline">Читать все отзывы в Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КАРТА ===== -->
+    <section class="section map-section reveal" id="map" style="background:#EEDBCC;">
+        <div class="container">
+            <h2 class="section-title">Как нас найти</h2>
+            <p class="section-sub">ТЦ «Маяк», ул. Чистопольская, 21, 2-й этаж, павильон 205 — прямо у эскалатора</p>
+            <div class="map-block">
+                <div class="map-address">
+                    <svg class="icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="#EEDBCC" stroke="#000000" stroke-width="1.5">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3" fill="#000000" stroke="none"/>
+                    </svg>
+                    Казань, ТЦ «Маяк», ул. Чистопольская, 21, 2-й этаж, павильон 205
+                </div>
+                <div class="map-container">
+                    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A6f3a0f3c23af4284924f31784c5259c4&amp;source=constructor" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="map-link">
+                    <a href="https://yandex.ru/maps/?text=Казань, Чистопольская, 21" target="_blank">Открыть в Яндекс.Картах</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ЗАПИСЬ ===== -->
+    <section class="booking-section-inner reveal" id="zapis">
+        <div class="container">
+            <h2 class="booking-title">Запись</h2>
+            <p class="booking-subtitle">Запишись на процедуру</p>
+            <p class="booking-intro">Выбери удобный способ связи — отвечу в течение 15 минут в рабочее время.</p>
+            <div class="info-cards">
+                <div class="info-card">
+                    <span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#000" stroke-width="1.5"/><polyline points="12 6 12 12 16 14" fill="none" stroke="#000" stroke-width="1.5"/></svg></span>
+                    <div class="label">Время работы</div>
+                    <div class="value">Ежедневно 10:00 – 21:00</div>
+                </div>
+                <div class="info-card">
+                    <span class="icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="none" stroke="#000" stroke-width="1.5"/></svg></span>
+                    <div class="label">Ответ на запись</div>
+                    <div class="value">В течение 15 минут в рабочее время</div>
+                </div>
+            </div>
+            <div class="form-section">
+                <p class="or-text">Или оставь заявку — мы перезвоним</p>
+                <form id="bookingForm" onsubmit="event.preventDefault(); alert('Заявка отправлена! Мы свяжемся с вами в ближайшее время.');">
+                    <div class="form-group"><label for="name">Твоё имя</label><input type="text" id="name" placeholder="Анна" required /></div>
+                    <div class="form-group"><label for="phone">Номер телефона</label><input type="tel" id="phone" placeholder="+7 (900) 000-00-00" required /></div>
+                    <div class="form-group">
+                        <label for="service">Интересует услуга</label>
+                        <select id="service">
+                            <option value="">Выберите услугу</option>
+                            <option>Классика</option><option>Объем 2D</option><option>Объем 3D</option><option>Объем 4D</option>
+                            <option>Коррекция ресниц</option><option>Ламинирование ресниц</option><option>Ламинирование бровей</option>
+                            <option>Окрашивание бровей</option><option>Коррекция бровей</option><option>Маникюр комбинированный</option>
+                            <option>Маникюр + гель-лак</option><option>Педикюр аппаратный</option><option>Педикюр + покрытие</option>
+                            <option>Снятие гель-лака</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="master">Мастер</label>
+                        <select id="master">
+                            <option>Любой мастер</option><option>Екатерина</option><option>Алина</option><option>Дарья</option><option>Марина</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="datetime">Дата и время</label><input type="datetime-local" id="datetime" required /></div>
+                    <button type="submit" class="btn-submit">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="contacts-section reveal" id="contacts">
+        <div class="container">
+            <h2 class="contacts-title">Контакты</h2>
+            <div class="contacts-items">
+                <a href="tel:+79062008085">
+                    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +7 (906) 200-80-85
+                </a>
+                <a href="https://t.me/artebeauty_kzn" target="_blank">
+                    <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Telegram
+                </a>
+                <a href="https://instagram.com/arte.beauty_kzn" target="_blank">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg>
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">Arte <span>Beauty</span></div>
+            <p class="tagline">Наращивание ресниц в Казани. Красота, которую ты заслуживаешь.</p>
+            <div class="footer-nav">
+                <a href="#uslugi">Цены и услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#masters">Мастера</a>
+                <a href="#otzyvy">Отзывы</a>
+                <a href="#map">Карта</a>
+                <a href="#zapis">Записаться</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <div class="footer-address">
+                <svg class="icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="#EEDBCC" stroke="#EEDBCC" stroke-width="1.5">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3" fill="#000000" stroke="none"/>
+                </svg>
+                Казань, ТЦ «Маяк», ул. Чистопольская, 21, 2-й этаж, павильон 205
+            </div>
+            <p class="privacy-text">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+            <div class="small">© 2026 Arte Beauty</div>
+        </div>
+    </footer>
+
+    <script>
+        // Бургер-меню
+        const burger = document.getElementById('burgerBtn');
+        const navLinksEl = document.getElementById('navLinks');
+        burger.addEventListener('click', () => navLinksEl.classList.toggle('open'));
+        navLinksEl.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinksEl.classList.remove('open')));
+
+        // Закрытие меню при клике вне его
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.nav-inner') && navLinksEl.classList.contains('open')) {
+                navLinksEl.classList.remove('open');
+            }
+        });
+
+        // Табы портфолио
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = {
+            lashes: document.getElementById('tab-lashes'),
+            brows: document.getElementById('tab-brows'),
+            manicure: document.getElementById('tab-manicure'),
+            pedicure: document.getElementById('tab-pedicure')
+        };
+        tabBtns.forEach(btn => btn.addEventListener('click', function() {
+            tabBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            Object.values(tabContents).forEach(tc => tc.classList.remove('active'));
+            tabContents[this.dataset.tab].classList.add('active');
+        }));
+
+        // Scroll Reveal
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+        reveals.forEach(el => observer.observe(el));
+
+        // Плавный скролл
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href === '#') return;
+            const target = document.querySelector(href);
+            if (target) {
+                e.preventDefault();
+                const offset = 80;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - offset;
+                window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                navLinksEl.classList.remove('open');
+            }
+        }));
+
+        // Карусель для услуг на мобильных
+        const servicesGrid = document.getElementById('servicesGrid');
+        const prevBtn = document.getElementById('servicesPrev');
+        const nextBtn = document.getElementById('servicesNext');
+        if (servicesGrid && prevBtn && nextBtn) {
+            const scrollAmount = 300;
+            prevBtn.addEventListener('click', () => servicesGrid.scrollBy({ left: -scrollAmount, behavior: 'smooth' }));
+            nextBtn.addEventListener('click', () => servicesGrid.scrollBy({ left: scrollAmount, behavior: 'smooth' }));
+            const checkScroll = () => {
+                const maxScroll = servicesGrid.scrollWidth - servicesGrid.clientWidth;
+                prevBtn.style.display = servicesGrid.scrollLeft > 5 ? 'flex' : 'none';
+                nextBtn.style.display = servicesGrid.scrollLeft < maxScroll - 5 ? 'flex' : 'none';
+            };
+            servicesGrid.addEventListener('scroll', checkScroll);
+            window.addEventListener('resize', checkScroll);
+            setTimeout(checkScroll, 200);
+        }
+
+        // Изменение фона навигации при скролле
+        const headerNav = document.querySelector('.header-nav');
+        const checkHeaderScroll = () => {
+            if (window.pageYOffset > 50) {
+                headerNav.classList.add('scrolled');
+            } else {
+                headerNav.classList.remove('scrolled');
+            }
+        };
+        window.addEventListener('scroll', checkHeaderScroll);
+        checkHeaderScroll();
+    </script>
+</body>
+</html>
